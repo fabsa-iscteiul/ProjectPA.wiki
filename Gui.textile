@@ -1,4 +1,14 @@
-In the file di.properties you can set the plugin to use and the actions which will correspond to buttons. Below is an example of how to set the properties
+In the file di.properties you can set the plugin to use and the actions which will correspond to the buttons. Below is an example of how to set the properties
 Gui.plugin=plugins.IconPlugin
 Gui.actions=actions.Edit,actions.SaveToFile,actions.Undo,actions.RemoveNoName
 
+This properties are added through annotations, @Inject for the plugin one and @InjectAdd for the actions.
+If no plugin is given then it will use the defaultPlugin which uses no images.
+
+The treeItems are builded using the BuildTreeVisitor.
+
+The edit button will allow to edit the name of the selected object.
+The saveToFile button will allow to save the serialization of an object to a file wherever the user wants.
+The removeNoName, will remove any objects that don't have a name.
+And finally the undo button will undo the last made action, in the case of the saveToFile it will delete the created file.
+There is also a searchBar so the user can search for a specific name, highlighting the objects with that name.
