@@ -1,0 +1,4 @@
+In the file di.properties you can set the plugin to use and the actions which will correspond to buttons. Below is an example of how to set the properties
+Gui.plugin=plugins.IconPlugin
+Gui.actions=actions.Edit,actions.SaveToFile,actions.Undo,actions.RemoveNoName
+
