@@ -14,8 +14,8 @@ data class Student(val studentName: String, val number: Number, val studentType:
 val jObj = JsonObject(Student("Francisco", 12345, StudentType.MASTER), "Student")
 
 The string "Student" is the name that will be displayed in the serialization to json. Using the example above it would be:
-{\n
-	"name":"Student",\n
+{
+	"name":"Student",
 	"children":
 	[
 		{
