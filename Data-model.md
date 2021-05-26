@@ -1,6 +1,6 @@
 Welcome to the ProjectPA wiki!
 
-To use the model data just create the variable you want and then use the corresponding class, for example if you want to use a DataClass then use JsonObject like this:
+To use the data model just create the variable you want and then use the corresponding class, for example if you want to use a DataClass then use JsonObject like this:
 
 enum class StudentType{
     BACHELOR,
